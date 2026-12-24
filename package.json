@@ -26,15 +26,15 @@
   "devDependencies": {
     "bibtex-parse-js": "^0.0.23",
     "chai": "^3.5.0",
-    "eslint": "^4.3.0",
+    "eslint": "^10.17.0",
     "eslint-config-google": "^0.9.1",
     "js-yaml": "^3.7.0",
     "jsdom": "11.3.0",
     "jsdom-global": "3.0.2",
     "marked": "^0.3.6",
-    "mocha": "^3.5.3",
+    "mocha": "^12.0.3",
     "prismjs": "^1.6.0",
-    "rollup": "^0.50.0",
+    "rollup": "^2.80.0",
     "rollup-plugin-babili": "^3.1.0",
     "rollup-plugin-buble": "^0.15.0",
     "rollup-plugin-commonjs": "^7.0.0",
@@ -42,12 +42,12 @@
     "rollup-plugin-grapher": "^0.2.0",
     "rollup-plugin-gzip": "^1.2.0",
     "rollup-plugin-node-resolve": "^2.0.0",
-    "rollup-plugin-serve": "^0.1.0",
+    "rollup-plugin-serve": "^1.0.2",
     "rollup-plugin-string": "^2.0.2",
     "rollup-plugin-uglify": "^1.0.1",
     "rollup-watch": "^2.5.0",
     "should": "^13.1.2",
-    "webpack": "^2.2.1"
+    "webpack": "^5.114.2"
   },
   "dependencies": {
     "@webcomponents/webcomponentsjs": "^1.0.7",
